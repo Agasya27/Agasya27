@@ -8,7 +8,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3500&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Agasya+Butolia+%F0%9F%91%8B;Full-Stack+%26+React+Native+Developer;AI%2FML+Enthusiast+%7C+Building+Real+Products" alt="Typing SVG" />
 
   <p>
-    <strong>B.Tech CSE (AI/ML)</strong> · Full-Stack Developer · React Native Intern<br/>
+    <strong>B.Tech CSE (AI/ML)</strong> · Full-Stack & Mobile Developer<br/>
     Building intelligent, production-ready apps — from mobile screens to ML-powered SaaS.
   </p>
 
@@ -16,7 +16,6 @@
     <a href="https://agasya-b-portfolio.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
     <a href="mailto:agasyabutolia@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
     <a href="https://github.com/Agasya27" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-    <a href="https://codolio.com/Agasya2706" target="_blank"><img src="https://img.shields.io/badge/Codolio-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Codolio"/></a>
   </p>
 
   <img src="https://komarev.com/ghpvc/?username=Agasya27&style=flat-square&color=58A6FF" alt="Profile views"/>
@@ -27,25 +26,25 @@
 
 ## About Me
 
-I'm a Computer Science (AI/ML) undergraduate at **Shri Ramdeobaba College of Engineering and Management, Nagpur**, with a diploma in Computer Engineering (85.31%). I care about shipping things people actually use — clean UI, solid APIs, and smart systems under the hood.
+I'm a full-stack developer who builds for **web and React Native** — Next.js apps and cross-platform mobile experiences, backed by solid APIs and ML where it makes the product smarter. I care about clean architecture, fast UX, and shipping software people can actually use.
 
-Right now I'm a **React Native Developer Intern at KnockOnce**, building **Triplin** (a guide-finding platform) with Expo + TypeScript. Before that, I shipped production frontend at **Opensource Pte Ltd**.
+**Currently building** across both platforms: React Native + Expo mobile apps, modern web UIs with React/Next.js, realtime SaaS dashboards, and ML features that live inside real products — not just notebooks.
 
-- Currently shipping mobile product features for Triplin under KnockOnce
-- Built **BizLocalize** — multi-tenant inventory SaaS with ML demand forecasting & WhatsApp stock capture
-- Explored healthcare AI at **NUS** (antibiotic resistance analysis)
+- Built **BizLocalize** — multi-tenant inventory SaaS (web) with ML demand forecasting & WhatsApp stock capture
+- Worked on healthcare AI for **antibiotic resistance analysis** (deep learning on large-scale datasets)
 - Ranked **2nd** at Brainwave Burst 2024 for an IoT mini-computer project
+- Always exploring the line between **AI/ML** and practical product engineering
 
-📍 Nagpur, MH, India · Open to internships, collaborations & interesting product work
+📍 Nagpur, MH, India · Open to collaborations, product work & cool engineering challenges
 
 ---
 
 ## What I'm Working On
 
-| Role | Org | Focus |
-|------|-----|--------|
-| **React Native Developer Intern** | KnockOnce · *Jun 2026 – Present* | Cross-platform Triplin screens · API integration · state & shipping client deliverables |
-| **SDE Intern** | Opensource Pte Ltd · *Nov 2025 – Feb 2026* | Responsive frontend · backend API integration · production UX |
+- Shipping **cross-platform mobile experiences** with React Native, Expo & TypeScript — clean screens, solid API flow, and production-ready UX
+- Building **intelligent product features** — realtime dashboards, demand forecasting, and NLP-powered workflows that solve real SME problems
+- Exploring the intersection of **AI/ML and full-stack engineering** — models that don't just sit in notebooks, but power usable apps
+- Sharpening systems thinking: architecture, state management, performance, and shipping with intention
 
 ---
 
@@ -67,24 +66,6 @@ Right now I'm a **React Native Developer Intern at KnockOnce**, building **Tripl
       <p>Analyzed large-scale healthcare datasets to detect antibiotic resistance patterns through feature extraction and model evaluation — built during work connected with NUS.</p>
       <p>
         <code>Python</code> <code>Pandas</code> <code>NumPy</code> <code>Scikit-learn</code> <code>Deep Learning</code>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Agasya27/user-analytics-app">User Analytics App</a></h3>
-      <p><em>Full-stack analytics</em></p>
-      <p>Session tracking and click heatmaps — understanding how users actually move through a product.</p>
-      <p>
-        <code>TypeScript</code> <code>Full-stack</code>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Agasya27/mini-framework">mini-framework</a></h3>
-      <p><em>React-inspired · from scratch</em></p>
-      <p>~500 lines of pure Vanilla JS: Virtual DOM, cursor-based hooks, SPA routing — zero dependencies. Built to deeply understand how frameworks work.</p>
-      <p>
-        <code>JavaScript</code> <code>Virtual DOM</code> <code>SPA</code>
       </p>
     </td>
   </tr>
@@ -153,13 +134,13 @@ Right now I'm a **React Native Developer Intern at KnockOnce**, building **Tripl
 
 ## GitHub Snapshot
 
-<div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Agasya27&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Agasya's GitHub stats"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Agasya27&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Agasya27&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&cache_seconds=86400" width="48%" alt="Agasya's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Agasya27&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=86400" width="40%" alt="Top languages" />
+</p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Agasya27&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=Agasya27&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="GitHub Streak" />
 </p>
 
 ---
@@ -171,7 +152,6 @@ I'm always up for chatting about product engineering, React Native, full-stack b
 - Portfolio: [agasya-b-portfolio.vercel.app](https://agasya-b-portfolio.vercel.app)
 - Email: [agasyabutolia@gmail.com](mailto:agasyabutolia@gmail.com)
 - GitHub: [github.com/Agasya27](https://github.com/Agasya27)
-- Codolio: [codolio.com/Agasya2706](https://codolio.com/Agasya2706)
 
 <div align="center">
 
