@@ -120,7 +120,7 @@ I'm a full-stack developer who builds for **web and React Native** — Next.js a
 
 ## Education & Credentials
 
-**Shri Ramdeobaba College of Engineering and Management** — B.Tech, CSE (AI & ML) · *Aug 2024 – Jun 2027 (Exp.)* · CGPA 7.32  
+**Shri Ramdeobaba College of Engineering and Management** — B.Tech, CSE (AI & ML) · *Aug 2024 – Jun 2027 (Exp.)*
 **G H Raisoni Institute of Engineering & Technology** — Diploma, Computer Engineering · *Jul 2024* · 85.31%
 
 | Certification | Issuer | When |
@@ -135,12 +135,12 @@ I'm a full-stack developer who builds for **web and React Native** — Next.js a
 ## GitHub Snapshot
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Agasya27&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&cache_seconds=86400" width="48%" alt="Agasya's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Agasya27&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=86400" width="40%" alt="Top languages" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Agasya27&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" width="48%" alt="Agasya's GitHub stats" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Agasya27&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="40%" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Agasya27&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=Agasya27&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
