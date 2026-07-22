@@ -121,7 +121,7 @@ I'm a full-stack developer who builds for **web and React Native** — Next.js a
 ## Education & Credentials
 
 **Shri Ramdeobaba College of Engineering and Management** — B.Tech, CSE (AI & ML) · *Aug 2024 – Jun 2027 (Exp.)*
-**G H Raisoni Institute of Engineering & Technology** — Diploma, Computer Engineering · *Jul 2024* · 85.31%
+**G H Raisoni Institute of Engineering & Technology** — Diploma, Computer Engineering · *Jul 2024* ·
 
 | Certification | Issuer | When |
 |---------------|--------|------|
